@@ -11,7 +11,7 @@
   },
   "pc": {
     "name": "3.1",
-    "file": "pc/PitchBox-3.1.exe",
+    "file": "pc/PitchBox-3.1.bin",
     "sha256": "4ef05a28ce0bd6242f42af3c4273a3a09741914db39196f010a7a42d7f71479d",
     "size": 16318351,
     "base": 1,
